@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:13:04Z",
+  "updated": "2026-12-02T17:02:47Z",
   "product": "LivePTV",
   "total": 89,
   "release": 0,
@@ -54,6 +54,14 @@
       "site": 0,
       "site_source": 0,
       "at": "2026-12-01T10:13:04Z"
+    },
+    "2026-12-02": {
+      "total": 89,
+      "release": 0,
+      "clone": 89,
+      "site": 0,
+      "site_source": 0,
+      "at": "2026-12-02T17:02:47Z"
     }
   },
   "clones": {
